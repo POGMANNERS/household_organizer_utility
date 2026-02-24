@@ -1,0 +1,23 @@
+HELLO MESSAGES
+{
+  "type": "hello",
+  'appName': appName,
+  'appVersion': appVersion
+}
+
+{
+  "type": "hello_ack",
+  'appName': appName,
+  'appVersion': appVersion
+}
+
+ChallengeMessages
+{
+  "type": "challenge",
+  'challenge': challenge
+}
+
+{
+  "type": "challenge_response",
+  'response': response
+}

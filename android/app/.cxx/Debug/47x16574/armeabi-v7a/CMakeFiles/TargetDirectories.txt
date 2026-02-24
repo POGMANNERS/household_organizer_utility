@@ -1,0 +1,2 @@
+D:/2_Szakdolgozat/house_management_app/android/app/.cxx/Debug/47x16574/armeabi-v7a/CMakeFiles/edit_cache.dir
+D:/2_Szakdolgozat/house_management_app/android/app/.cxx/Debug/47x16574/armeabi-v7a/CMakeFiles/rebuild_cache.dir
